@@ -32,7 +32,7 @@ Susunan mengikuti alur penelitian: naskah → data → kode → hasil → model.
 | `1_Naskah_Publikasi/` | Manuskrip final RESWARA (DOCX/PDF), LoA (ID & EN), catatan *reviewer*, hasil cek Turnitin, dan bukti korespondensi editorial (`e2`) |
 | `2_Dataset/` | Dataset kurasi 3.000 URL (`dataset_eksperimen_id.csv`) dan matriks ekstraksi 19 fitur numerik (`dataset_fitur_terekstrak.csv`) |
 | `3_Kode_Eksperimen/` | Pipeline akuisisi (`ambil_dataset.py`), ekstraksi fitur (`fitur_leksikal.py`), pelatihan & CV (`train_model.py`), agregasi & plot (`results.py`), purwarupa Streamlit (`app.py`), dan `requirements.txt` |
-| `4_Hasil_Eksperimen/` | Ringkasan metrik 10-Fold CV (`hasil_evaluasi.csv`), metadata SMOTE (`info_smote.json`), figur naskah (`figure2_clean.png`, `gambar_evaluasi_*.png`), dan tangkapan layar aplikasi (`screenshots/`) |
+| `4_Hasil_Eksperimen/` | Ringkasan metrik 10-Fold CV (`hasil_evaluasi.csv`), metadata SMOTE (`info_smote.json`), figur naskah (`gambar_evaluasi_1.png`, `gambar_evaluasi_2.png`), dan tangkapan layar aplikasi (`screenshots/`) |
 | `5_Model/` | Bobot model terserialisasi (`.pkl` via Joblib): `model_rf.pkl`, `model_xgb.pkl`, dan `model_lr.pkl` |
 
 ## Data dan Model
