@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Apabila menggunakan kode, dataset, atau temuan dari repositori ini, mohon sitasi artikel berikut."
+type: software
+title: "Phishing URL Classification on Indonesian Domains Based on Lexical Feature Extraction Using Random Forest and XGBoost"
+authors:
+  - family-names: "Fakhri"
+    given-names: "Zahid Rizky"
+    affiliation: "Universitas Pembangunan Jaya"
+  - family-names: "Nurhaida"
+    given-names: "Ida"
+    affiliation: "Universitas Pembangunan Jaya"
+repository-code: "https://github.com/Zahid09987/Penelitian-Karya-Akhir-Zahid"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Phishing URL Classification on Indonesian Domains Based on Lexical Feature Extraction Using Random Forest and XGBoost"
+  authors:
+    - family-names: "Fakhri"
+      given-names: "Zahid Rizky"
+    - family-names: "Nurhaida"
+      given-names: "Ida"
+  journal: "RESWARA: Jurnal Riset Ilmu Teknik"
+  volume: 5
+  issue: 1
+  start: 1
+  end: 5
+  year: 2027
+  doi: "10.70716/reswara.v5i1.1012"

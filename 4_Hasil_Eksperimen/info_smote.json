@@ -1,0 +1,11 @@
+{
+    "total_dataset": 3000,
+    "total_legitimate": 1500,
+    "total_phishing": 1500,
+    "train_sebelum_smote_legit": 1200,
+    "train_sebelum_smote_phish": 1200,
+    "train_sesudah_smote_legit": 1200,
+    "train_sesudah_smote_phish": 1200,
+    "test_murni_legit": 300,
+    "test_murni_phish": 300
+}
