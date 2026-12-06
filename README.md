@@ -80,7 +80,7 @@ Evaluasi agregat *10-Fold Stratified Cross-Validation* ($N = 3.000$):
 
 ## Sitasi
 
-Fakhri, Z. R., & Nurhaida, I. (2027). Phishing URL Classification on Indonesian Domains Based on Lexical Feature Extraction Using Random Forest and XGBoost. *RESWARA: Jurnal Riset Ilmu Teknik*, 5(1), 1–5. https://doi.org/10.70716/reswara.v5i1.1012
+Fakhri, Z. R., & Nurhaida, I. (2027). Phishing URL Classification on Indonesian Domains Based on Lexical Feature Extraction Using Random Forest and XGBoost. *RESWARA: Jurnal Riset Ilmu Teknik*, 5(1), 1–14. https://doi.org/10.70716/reswara.v5i1.1012
 
 ## Lisensi
 
